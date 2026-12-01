@@ -20,3 +20,4 @@ Thumbs.db
 
 # Lua
 luac.out
+!we.metadata.json
