@@ -6,6 +6,6 @@
   "site": "https://git.teletypegames.org/demos/love-demo",
   "repo": "https://git.teletypegames.org/demos/love-demo",
   "license": "MIT",
-  "category": "game",
+  "category": "demo",
   "version": "1.0.1"
 }
