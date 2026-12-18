@@ -24,6 +24,12 @@ build:
 	@echo "==> Checking Love2D syntax"
 	luac -p *.lua 2>/dev/null || true
 
+run: build
+	love .
+
+check:
+	luac -p $$(find . -name '*.lua' -not -path './$(DIST_DIR)/*' -not -path './.git/*')
+
 love:
 	@mkdir -p $(DIST_DIR)
 	@echo "==> Building .love package"
@@ -166,4 +172,4 @@ watch:
 clean:
 	rm -rf $(BIN_DIR) $(DIST_DIR)
 
-.PHONY: all build love web export binaries binary-win binary-mac binary-linux watch clean
+.PHONY: all build run check love web export binaries binary-win binary-mac binary-linux watch clean
