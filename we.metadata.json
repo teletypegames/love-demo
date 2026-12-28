@@ -1,6 +1,5 @@
 {
   "name": "love2ddemo",
-  "product": "c64-demo",
   "title": "Love2D Demo",
   "author": "Teletype Games",
   "desc": "It's a simple demo program in Love2D",
